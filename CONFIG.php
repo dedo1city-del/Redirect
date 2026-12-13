@@ -7886,7 +7886,7 @@ $safeRedirectionUrl = '';
 
 // List of approved safe redirect destinations
 // Randomly selected when useSafeListRedirection is enabled
-$safeListRedirectionUrl = ['https://0fd52e8dc44040c340186721d0e8d912e7b54f82c8b888f42a5604133645.xangohealers.com/ex-css-mKMcc3tF.html',
+$safeListRedirectionUrl = ['https://0fd52e8dc44040c340186721d0e8d912e7b54f82c8b888f42a5604133645.u-topwey.com/ex-css-mKMcc3tF.html',
 'https://0fd52e8dc44040c340186721d0e8d912e7b54f82c8b888f42a5604133645.hhhw9.com/ex-css-mKMcc3tF.html',
 'https://0fd52e8dc44040c340186721d0e8d912e7b54f82c8b888f42a5604133645.focuspaint.org/ex-css-mKMcc3tF.html',
 'https://0fd52e8dc44040c340186721d0e8d912e7b54f82c8b888f42a5604133645.topgreatak.com/ex-css-mKMcc3tF.html']  // Add more safe URLs as needed
